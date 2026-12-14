@@ -1,4 +1,4 @@
-module github.com/ChaeHaejoong/lazytodo
+module github.com/chaehaejoong/lazytodo
 
 go 1.26.0
 
